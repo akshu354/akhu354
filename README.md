@@ -26,7 +26,7 @@
 - Upload trends
 - Engagement ratio(Likes/Views)
 
----
+  ---
 
 ### Flight Price Prediction
 - Build an ML model using Random Forest
